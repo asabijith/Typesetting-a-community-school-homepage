@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverside Community School - Excellence in Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Custom Properties for Typography */
+        :root {
+            /* Typography Scale */
+            --font-size-xs: 0.75rem;    /* 12px */
+            --font-size-sm: 0.875rem;   /* 14px */
+            --font-size-base: 1rem;     /* 16px */
+            --font-size-lg: 1.125rem;   /* 18px */
+            --font-size-xl: 1.25rem;    /* 20px */
+            --font-size-2xl: 1.5rem;    /* 24px */
+            --font-size-3xl: 1.875rem;  /* 30px */
+            --font-size-4xl: 2.25rem;   /* 36px */
+            --font-size-5xl: 3rem;      /* 48px */
+            --font-size-6xl: 3.75rem;   /* 60px */
+
+            /* Line Heights */
+            --line-height-tight: 1.25;
+            --line-height-normal: 1.5;
+            --line-height-relaxed: 1.625;
+            --line-height-loose: 2;
+
+            /* Letter Spacing */
+            --letter-spacing-tight: -0.025em;
+            --letter-spacing-normal: 0em;
+            --letter-spacing-wide: 0.025em;
+            --letter-spacing-wider: 0.05em;
+            --letter-spacing-widest: 0.1em;
+
+            /* Font Families */
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-serif: 'Crimson Text', Georgia, 'Times New Roman', serif;
+
+            /* Colors */
+            --color-primary: #2563eb;
+            --color-secondary: #059669;
+            --color-accent: #dc2626;
+            --color-neutral-50: #f9fafb;
+            --color-neutral-100: #f3f4f6;
+            --color-neutral-200: #e5e7eb;
+            --color-neutral-300: #d1d5db;
+            --color-neutral-400: #9ca3af;
+            --color-neutral-500: #6b7280;
+            --color-neutral-600: #4b5563;
+            --color-neutral-700: #374151;
+            --color-neutral-800: #1f2937;
+            --color-neutral-900: #111827;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-normal);
+            color: var(--color-neutral-700);
+            background-color: var(--color-neutral-50);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        /* Typography Utilities */
+        .font-sans { font-family: var(--font-sans); }
+        .font-serif { font-family: var(--font-serif); }
+
+        .text-xs { font-size: var(--font-size-xs); }
+        .text-sm { font-size: var(--font-size-sm); }
+        .text-base { font-size: var(--font-size-base); }
+        .text-lg { font-size: var(--font-size-lg); }
+        .text-xl { font-size: var(--font-size-xl); }
+        .text-2xl { font-size: var(--font-size-2xl); }
+        .text-3xl { font-size: var(--font-size-3xl); }
+        .text-4xl { font-size: var(--font-size-4xl); }
+        .text-5xl { font-size: var(--font-size-5xl); }
+
+        .font-light { font-weight: 300; }
+        .font-normal { font-weight: 400; }
+        .font-medium { font-weight: 500; }
+        .font-semibold { font-weight: 600; }
+        .font-bold { font-weight: 700; }
+        .font-extrabold { font-weight: 800; }
+
+        .leading-tight { line-height: var(--line-height-tight); }
+        .leading-normal { line-height: var(--line-height-normal); }
+        .leading-relaxed { line-height: var(--line-height-relaxed); }
+        .leading-loose { line-height: var(--line-height-loose); }
+
+        .tracking-tight { letter-spacing: var(--letter-spacing-tight); }
+        .tracking-normal { letter-spacing: var(--letter-spacing-normal); }
+        .tracking-wide { letter-spacing: var(--letter-spacing-wide); }
+        .tracking-wider { letter-spacing: var(--letter-spacing-wider); }
+        .tracking-widest { letter-spacing: var(--letter-spacing-widest); }
+
+        /* Header & Navigation */
+        header {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            background: var(--color-primary);
+            color: white;
+            padding: 0.5rem 0;
+            font-size: var(--font-size-sm);
+        }
+
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-text {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-2xl);
+            font-weight: 600;
+            color: var(--color-primary);
+            letter-spacing: var(--letter-spacing-tight);
+        }
+
+        .logo-subtitle {
+            font-size: var(--font-size-sm);
+            color: var(--color-neutral-500);
+            font-style: italic;
+            margin-top: -0.25rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--color-neutral-700);
+            font-weight: 500;
+            font-size: var(--font-size-base);
+            letter-spacing: var(--letter-spacing-wide);
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -0.25rem;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--color-primary);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: white;
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-5xl);
+            font-weight: 600;
+            line-height: var(--line-height-tight);
+            letter-spacing: var(--letter-spacing-tight);
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-subtitle {
+            font-size: var(--font-size-xl);
+            font-weight: 300;
+            line-height: var(--line-height-relaxed);
+            letter-spacing: var(--letter-spacing-wide);
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: var(--color-primary);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            font-size: var(--font-size-lg);
+            letter-spacing: var(--letter-spacing-wide);
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-4xl);
+            font-weight: 600;
+            color: var(--color-neutral-800);
+            line-height: var(--line-height-tight);
+            letter-spacing: var(--letter-spacing-tight);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            font-size: var(--font-size-lg);
+            color: var(--color-neutral-600);
+            line-height: var(--line-height-relaxed);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-2xl);
+            font-weight: 600;
+            color: var(--color-neutral-800);
+            margin-bottom: 1rem;
+            line-height: var(--line-height-tight);
+        }
+
+        .about-text p {
+            font-size: var(--font-size-lg);
+            line-height: var(--line-height-relaxed);
+            color: var(--color-neutral-600);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p:first-of-type {
+            font-size: var(--font-size-xl);
+            font-weight: 500;
+            color: var(--color-neutral-700);
+        }
+
+        /* Statistics */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .stat-number {
+            font-size: var(--font-size-4xl);
+            font-weight: 800;
+            color: var(--color-primary);
+            line-height: var(--line-height-tight);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: var(--font-size-base);
+            font-weight: 500;
+            color: var(--color-neutral-600);
+            text-transform: uppercase;
+            letter-spacing: var(--letter-spacing-wider);
+        }
+
+        /* Programs Section */
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .program-card {
+            background: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--color-primary);
+        }
+
+        .program-card:nth-child(2n) {
+            border-left-color: var(--color-secondary);
+        }
+
+        .program-card:nth-child(3n) {
+            border-left-color: var(--color-accent);
+        }
+
+        .program-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .program-title {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-xl);
+            font-weight: 600;
+            color: var(--color-neutral-800);
+            margin-bottom: 1rem;
+            line-height: var(--line-height-tight);
+        }
+
+        .program-description {
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-relaxed);
+            color: var(--color-neutral-600);
+            margin-bottom: 1.5rem;
+        }
+
+        .program-features {
+            list-style: none;
+        }
+
+        .program-features li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: var(--font-size-sm);
+            color: var(--color-neutral-600);
+        }
+
+        .program-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--color-secondary);
+            font-weight: bold;
+        }
+
+        /* News Section */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .news-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .news-content {
+            padding: 1.5rem;
+        }
+
+        .news-date {
+            font-size: var(--font-size-sm);
+            color: var(--color-neutral-500);
+            text-transform: uppercase;
+            letter-spacing: var(--letter-spacing-wider);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .news-title {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            color: var(--color-neutral-800);
+            line-height: var(--line-height-tight);
+            margin-bottom: 0.75rem;
+        }
+
+        .news-excerpt {
+            font-size: var(--font-size-sm);
+            line-height: var(--line-height-relaxed);
+            color: var(--color-neutral-600);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-neutral-800);
+            color: var(--color-neutral-200);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            font-family: var(--font-serif);
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            color: white;
+            margin-bottom: 1rem;
+            letter-spacing: var(--letter-spacing-wide);
+        }
+
+        .footer-section p, .footer-section li {
+            font-size: var(--font-size-sm);
+            line-height: var(--line-height-relaxed);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: var(--color-neutral-300);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--color-neutral-600);
+            padding-top: 1rem;
+            text-align: center;
+            font-size: var(--font-size-sm);
+            color: var(--color-neutral-400);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: var(--font-size-3xl);
+            }
+
+            .hero-subtitle {
+                font-size: var(--font-size-lg);
+            }
+
+            .section-title {
+                font-size: var(--font-size-3xl);
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+
+        /* Accessibility & Focus States */
+        a:focus, button:focus {
+            outline: 2px solid var(--color-primary);
+            outline-offset: 2px;
+        }
+
+        /* Text Selection */
+        ::selection {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Animation for counters */
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-counter {
+            animation: countUp 0.6s ease-out;
+        }
+
+        /* Text animation on scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <span>(555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <span>info@riversideschool.edu</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <span class="tracking-wider text-sm">Follow Us: Facebook | Twitter | Instagram</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <nav class="nav-container">
+                <div class="logo">
+                    <div>
+                        <div class="logo-text">Riverside Community School</div>
+                        <div class="logo-subtitle">Excellence • Innovation • Community</div>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#programs" class="nav-link">Programs</a></li>
+                    <li><a href="#admissions" class="nav-link">Admissions</a></li>
+                    <li><a href="#news" class="nav-link">News</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <h1 class="hero-title">Nurturing Tomorrow's Leaders</h1>
+                    <p class="hero-subtitle">Empowering students through innovative education, strong community values, and personalized learning experiences that prepare them for a bright future.</p>
+                    <a href="#admissions" class="cta-button">Apply Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">About Our School</h2>
+                    <p class="section-subtitle">Building stronger communities through exceptional education and fostering lifelong learning in a supportive environment.</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text fade-in">
+                        <h3>Our Mission</h3>
+                        <p class="leading-relaxed">At Riverside Community School, we believe every child deserves access to quality education that nurtures their unique talents and prepares them for success in an ever-changing world.</p>
+                        
+                        <p>Our dedicated faculty and staff work collaboratively to create an inclusive learning environment where students develop critical thinking skills, creativity, and strong character values. We emphasize hands-on learning, technology integration, and community engagement.</p>
+                        
+                        <p>Through our comprehensive programs and supportive community partnerships, we prepare students not just for academic success, but for meaningful contributions to society as engaged citizens and lifelong learners.</p>
+                    </div>
+                    
+                    <div class="stats fade-in">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="1250">0</div>
+                            <div class="stat-label">Students</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="85">0</div>
+                            <div class="stat-label">Teachers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="95">0</div>
+                            <div class="stat-label">% Graduation Rate</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">Years Serving</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="section" style="background: var(--color-neutral-100);">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Academic Programs</h2>
+                    <p class="section-subtitle">Comprehensive educational pathways designed to meet diverse learning needs and prepare students for future success.</p>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card fade-in">
+                        <h3 class="program-title">Elementary Education</h3>
+                        <p class="program-description">Building strong foundations in literacy, numeracy, and critical thinking through engaging, hands-on learning experiences tailored to young minds.</p>
+                        <ul class="program-features">
+                            <li>Small class sizes (18:1 ratio)</li>
+                            <li>Integrated STEAM curriculum</li>
+                            <li>Bilingual education options</li>
+                            <li>After-school enrichment programs</li>
+                            <li>Parent involvement initiatives</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="program-card fade-in">
+                        <h3 class="program-title">Middle School</h3>
+                        <p class="program-description">Navigating the crucial transition years with comprehensive academic support, character development, and exploration of interests and talents.</p>
+                        <ul class="program-features">
+                            <li>Advisory program for personalized support</li>
+                            <li>Advanced placement courses</li>
+                            <li>Robotics and coding clubs</li>
+                            <li>Sports and arts programs</li>
+                            <li>Community service projects</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="program-card fade-in">
+                        <h3 class="program-title">High School</h3>
+                        <p class="program-description">College and career preparation through rigorous academics, leadership opportunities, and real-world application of knowledge and skills.</p>
+                        <ul class="program-features">
+                            <li>College dual enrollment</li>
+                            <li>Career pathway programs</li>
+                            <li>Advanced placement courses</li>
+                            <li>Student government</li>
+                            <li>Internship opportunities</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Latest News & Events</h2>
+                    <p class="section-subtitle">Stay connected with the latest happenings, achievements, and upcoming events in our school community.</p>
+                </div>
+                
+                <div class="news-grid">
+                    <article class="news-card fade-in">
+                        <div class="news-content">
+                            <time class="news-date">March 15, 2024</time>
+                            <h3 class="news-title">Spring Science Fair Winners Announced</h3>
+                            <p class="news-excerpt">Our talented students showcased innovative projects ranging from renewable energy solutions to biotechnology research, demonstrating exceptional scientific inquiry and creativity.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="news-card fade-in">
+                        <div class="news-content">
+                            <time class="news-date">March 10, 2024</time>
+                            <h3 class="news-title">New STEAM Lab Opens This Fall</h3>
+                            <p class="news-excerpt">Thanks to community support and grants, our state-of-the-art STEAM laboratory will provide hands-on learning experiences in science, technology, engineering, arts, and mathematics.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="news-card fade-in">
+                        <div class="news-content">
+                            <time class="news-date">March 5, 2024</time>
+                            <h3 class="news-title">Drama Club Presents "Our Town"</h3>
+                            <p class="news-excerpt">Join us for three spectacular performances of Thornton Wilder's classic play, featuring our talented student actors and behind-the-scenes crew members.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <p>1234 Education Avenue<br>
+                    Riverside, CA 92501</p>
+                    <p>Phone: (555) 123-4567<br>
+                    Email: info@riversideschool.edu</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#calendar">School Calendar</a></li>
+                        <li><a href="#resources">Student Resources</a></li>
+                        <li><a href="#employment">Employment</a></li>
+                        <li><a href="#policies">Policies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#elementary">Elementary</a></li>
+                        <li><a href="#middle">Middle School</a></li>
+                        <li><a href="#high">High School</a></li>
+                        <li><a href="#special">Special Education</a></li>
+                        <li><a href="#sports">Athletics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#pta">Parent Teacher Association</a></li>
+                        <li><a href="#volunteer">Volunteer Opportunities</a></li>
+                        <li><a href="#partnerships">Community Partnerships</a></li>
+                        <li><a href="#alumni">Alumni Network</a></li>
+                        <li><a href="#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Riverside Community School. All rights reserved. | <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Use</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Animated counter function
+        function animateCounter(element, target, duration = 2000) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            
+            const timer = setInterval(() => {
+                start += increment;
+                element.textContent = Math.floor(start);
+                
+                if (start >= target) {
+                    element.textContent = target + (element.textContent.includes('%') ? '' : '');
+                    clearInterval(timer);
+                }
+            }, 16);
+        }
+
+        // Counter animation trigger
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-target'));
+                        counter.classList.add('animate-counter');
+                        animateCounter(counter, target);
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        // Observe stats section
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navigation highlight on scroll
+        function highlightNavOnScroll() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop <= 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.style.color = '';
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.style.color = 'var(--color-primary)';
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightNavOnScroll);
+
+        // Typography enhancement on load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add proper typography classes based on content
+            const headings = document.querySelectorAll('h1, h2, h3, h4, h5, h6');
+            headings.forEach(heading => {
+                // Ensure proper line height for headings
+                if (!heading.classList.contains('leading-tight')) {
+                    heading.classList.add('leading-tight');
+                }
+            });
+
+            // Enhance paragraph typography
+            const paragraphs = document.querySelectorAll('p');
+            paragraphs.forEach(p => {
+                if (!p.classList.contains('leading-relaxed') && !p.classList.contains('leading-normal')) {
+                    p.classList.add('leading-relaxed');
+                }
+            });
+
+            // Add hanging punctuation for quotes (if any)
+            const quotes = document.querySelectorAll('blockquote');
+            quotes.forEach(quote => {
+                quote.style.textIndent = '-0.5em';
+                quote.style.paddingLeft = '0.5em';
+            });
+        });
+
+        // Mobile menu toggle (for responsive behavior)
+        function createMobileMenu() {
+            const header = document.querySelector('header .container');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            // Create mobile menu button
+            const mobileMenuBtn = document.createElement('button');
+            mobileMenuBtn.innerHTML = '☰';
+            mobileMenuBtn.style.cssText = `
+                display: none;
+                background: none;
+                border: none;
+                font-size: 1.5rem;
+                color: var(--color-neutral-700);
+                cursor: pointer;
+                padding: 0.5rem;
+            `;
+            
+            // Insert mobile menu button
+            const navContainer = document.querySelector('.nav-container');
+            navContainer.appendChild(mobileMenuBtn);
+            
+            // Mobile menu functionality
+            mobileMenuBtn.addEventListener('click', () => {
+                navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+                navMenu.style.position = 'absolute';
+                navMenu.style.top = '100%';
+                navMenu.style.left = '0';
+                navMenu.style.right = '0';
+                navMenu.style.background = 'white';
+                navMenu.style.flexDirection = 'column';
+                navMenu.style.padding = '1rem';
+                navMenu.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+            });
+
+            // Show mobile menu button on small screens
+            function checkScreenSize() {
+                if (window.innerWidth <= 768) {
+                    mobileMenuBtn.style.display = 'block';
+                    navMenu.style.display = 'none';
+                } else {
+                    mobileMenuBtn.style.display = 'none';
+                    navMenu.style.display = 'flex';
+                    navMenu.style.position = 'static';
+                    navMenu.style.flexDirection = 'row';
+                    navMenu.style.padding = '0';
+                    navMenu.style.background = 'transparent';
+                    navMenu.style.boxShadow = 'none';
+                }
+            }
+
+            window.addEventListener('resize', checkScreenSize);
+            checkScreenSize();
+        }
+
+        // Initialize mobile menu
+        createMobileMenu();
+
+        // Text contrast and readability enhancements
+        function enhanceReadability() {
+            // Ensure proper contrast ratios
+            const textElements = document.querySelectorAll('p, span, a, li');
+            textElements.forEach(element => {
+                const backgroundColor = window.getComputedStyle(element).backgroundColor;
+                const color = window.getComputedStyle(element).color;
+                
+                // Add subtle text shadow for better readability on gradient backgrounds
+                if (element.closest('.hero')) {
+                    element.style.textShadow = '0 1px 2px rgba(0, 0, 0, 0.1)';
+                }
+            });
+
+            // Optimize line length for better readability
+            const contentBlocks = document.querySelectorAll('.about-text p, .program-description, .news-excerpt');
+            contentBlocks.forEach(block => {
+                const words = block.textContent.split(' ').length;
+                if (words > 25) {
+                    block.style.maxWidth = '65ch'; // Optimal line length
+                }
+            });
+        }
+
+        // Apply readability enhancements
+        enhanceReadability();
+
+        // Dynamic font loading optimization
+        function optimizeFontLoading() {
+            // Preload critical fonts
+            const fontPreloads = [
+                'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap',
+                'https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap'
+            ];
+
+            fontPreloads.forEach(fontUrl => {
+                const link = document.createElement('link');
+                link.rel = 'preload';
+                link.as = 'style';
+                link.href = fontUrl;
+                document.head.appendChild(link);
+            });
+        }
+
+        // Initialize font optimization
+        optimizeFontLoading();
+
+        // Print styles optimization
+        function optimizeForPrint() {
+            const printStyles = document.createElement('style');
+            printStyles.innerHTML = `
+                @media print {
+                    body { 
+                        font-family: Georgia, 'Times New Roman', serif;
+                        font-size: 12pt;
+                        line-height: 1.4;
+                        color: #000;
+                    }
+                    .hero, .stats, .footer { display: none; }
+                    .section { page-break-inside: avoid; }
+                    h1, h2, h3 { page-break-after: avoid; }
+                    a { text-decoration: underline; }
+                    a[href^="http"]:after { 
+                        content: " (" attr(href) ")";
+                        font-size: 10pt;
+                        color: #666;
+                    }
+                }
+            `;
+            document.head.appendChild(printStyles);
+        }
+
+        optimizeForPrint();
+
+        // Accessibility enhancements
+        function enhanceAccessibility() {
+            // Add skip navigation link
+            const skipLink = document.createElement('a');
+            skipLink.href = '#main';
+            skipLink.textContent = 'Skip to main content';
+            skipLink.style.cssText = `
+                position: absolute;
+                top: -40px;
+                left: 6px;
+                background: var(--color-primary);
+                color: white;
+                padding: 8px;
+                text-decoration: none;
+                border-radius: 4px;
+                z-index: 1000;
+            `;
+            skipLink.addEventListener('focus', () => {
+                skipLink.style.top = '6px';
+            });
+            skipLink.addEventListener('blur', () => {
+                skipLink.style.top = '-40px';
+            });
+            document.body.insertBefore(skipLink, document.body.firstChild);
+
+            // Add aria-labels to important sections
+            document.querySelector('main').setAttribute('id', 'main');
+            document.querySelector('.hero').setAttribute('aria-label', 'Hero section with school introduction');
+            document.querySelector('#about').setAttribute('aria-label', 'About our school section');
+            document.querySelector('#programs').setAttribute('aria-label', 'Academic programs section');
+        }
+
+        enhanceAccessibility();
+    </script>
+</body>
+</html>
